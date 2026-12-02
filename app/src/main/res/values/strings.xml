@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Amazing Wallpapers</string>
+    <string name="search_wallpaper_you_want">Search WallPaper !</string>
+    <string name="please_enter">Please Enter !</string>
+    <string name="download">Download !</string>
+    <string name="enter_file_name_that_you_want_to_save">Enter File name that you want to Save !</string>
+    <string name="enter_file_name_that_you_want_to_share">Enter file name that you want to Share</string>
+    <string name="share">Share !</string>
+</resources>
